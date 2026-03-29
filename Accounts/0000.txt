@@ -1,0 +1,4 @@
+Name: John Doe
+Username: johndoe
+Email: johndoe@example.com
+Password: 12345
